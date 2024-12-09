@@ -10,9 +10,19 @@
 FluentAI is inspired by the method detailed in the paper [SmartPhone: Exploring Keyword Mnemonic with Auto-generated Verbal and Visual Cues by Jaewook Lee and Andrew Lan](https://arxiv.org/pdf/2305.10436.pdf). The aim is to recreate their approach using accessible, open-source models.
 The pipeline they propose, as shown below, serves as the blueprint for our project. It illustrates the process of automating language learning, blending cutting-edge AI techniques with proven language learning methodology.
 
+![smartphone-pipe](https://github.com/StephanAkkerman/FluentAI/assets/45365128/c9ca3190-b136-453d-91cd-f785eac11fa3)
+
+The SmartPhone paper uses the ideas from the 2014 paper [TransPhoner: Automated Mnemonic Keyword Generation](https://graphics.stanford.edu/projects/transphoner/). This paper is the foundation of the methods they use in SmartPhone but does not use AI for the creation of mnemonics. In the image below you can see how it creates phonetically similar mnemonics for a given word, such as ratatouille.
+
+![transphoner](https://github.com/user-attachments/assets/0fcf5555-547a-457a-8a43-17ed06bb43dc)
+
 ## What is FluentAI for?
 
+FluentAI is meant for people who want a more efficient way of learning vocabulary when learning languages.
+
 ## How does FluentAI work?
+
+In this section, we will describe the technical process of how FluentAI creates the mnemonics and the images.
 
 ### Mnemonic Word Generation 🏭
 
@@ -42,7 +52,7 @@ To determine the best mnemonic word, we use the methods described above. The res
 
 ### Mnemonic Image Generation
 
-TODO
+Just like the previously mentioned papers, the best mnemonic word is passed to an LLM that creates the input for the text-to-image model. The output of this LLM is then passed to the text-to-image model that then generates the image.
 
 ## How is FluentAI designed?
 
