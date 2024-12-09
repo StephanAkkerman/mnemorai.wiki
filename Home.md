@@ -2,8 +2,8 @@
 
 1. [What is FluentAI?](#what-is-fluentai)
 2. [What is FluentAI for?](#what-is-fluentai-for)
-3. [How does FluentAI work?](#how)
-4. [What design principle underlie FluentAI?](#what-design)
+3. [How does FluentAI work?](#how-does-fluentai-work)
+4. [How is FluentAI designed?](#how-is-fluentai-designed)
 
 ## What is FluentAI?
 
