@@ -56,4 +56,8 @@ Just like the previously mentioned papers, the best mnemonic word is passed to a
 
 ## How is FluentAI designed?
 
-For the architectural overview view our [Figma board](https://www.figma.com/board/zkIYtrCM3ri0ER62p4WiEt/Architectural-Overview?node-id=0-1&t=6vREjL5A8JitOAeG-1)
+The image below displays the overview of the design.
+
+![figma](https://github.com/StephanAkkerman/FluentAI/blob/main/img/Architectural%20Overview.png)
+
+To see the latest updates of the architectural overview view our [Figma board](https://www.figma.com/board/zkIYtrCM3ri0ER62p4WiEt/Architectural-Overview?node-id=0-1&t=6vREjL5A8JitOAeG-1)
