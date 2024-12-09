@@ -61,3 +61,8 @@ The image below displays the overview of the design.
 ![figma](https://github.com/StephanAkkerman/FluentAI/blob/main/img/Architectural%20Overview.png)
 
 To see the latest updates of the architectural overview view our [Figma board](https://www.figma.com/board/zkIYtrCM3ri0ER62p4WiEt/Architectural-Overview?node-id=0-1&t=6vREjL5A8JitOAeG-1)
+
+### Code overview
+The image below shows how the classes are connected with each other in the back-end and front-end.
+
+![fluentai drawio](https://github.com/user-attachments/assets/c1f99362-7631-4d8d-98c6-ac591301835b)
