@@ -1,6 +1,6 @@
 ![FluentAI](https://github.com/StephanAkkerman/FluentAI/blob/main/img/banner-withbg.jpg)
 
-1. [What is FluentAI?](What-is-FluentAI?)
+1. [What is FluentAI?](#What-is-FluentAI?)
 2. What is FluentAI for?
 3. How does FluentAI work?
 4. What design principle underlie FluentAI?
