@@ -10,27 +10,27 @@ The languages in the table below are currently supported for learning. The langu
 
 The `vocab guide` column indicates whether a vocabulary guide is available for the language. The vocabulary guide is a list of the most common words in the language, which can be used to learn the language. You can find the original list [here](https://huggingface.co/datasets/StephanAkkerman/frequency-words-2018#supported-languages).
 
-| Language                  | Code      | g2p | translation | vocab guide |
+| Language                  | Code      | g2p | translation | TTS | 
 | ------------------------- | --------- | --- | ----------- | ----------- |
 | Adyghe                    | ady       | ✅  |             |             |
 | Afrikaans                 | afr       | ✅  | ✅          | ✅          |
-| Albanian                  | sqi       | ✅  | ✅          | ✅          |
-| Amharic                   | amh       | ✅  | ✅          |             |
+| Albanian                  | sqi       | ✅  | ✅          |            |
+| Amharic                   | amh       | ✅  | ✅          | ✅          |
 | Arabic                    | ara       | ✅  | ✅          | ✅          |
 | Aragonese                 | arg       | ✅  |             |             |
-| Armenian (Eastern)        | arm-e     | ✅  | ✅          | ✅          |
-| Armenian (Western)        | arm-w     | ✅  | ✅          | ✅          |
+| Armenian (Eastern)        | arm-e     | ✅  | ✅          |            |
+| Armenian (Western)        | arm-w     | ✅  | ✅          |           |
 | Azerbaijani               | aze       | ✅  | ✅          |             |
 | Bashkir                   | bak       | ✅  | ✅          |             |
-| Basque                    | eus       | ✅  | ✅          | ✅          |
+| Basque                    | eus       | ✅  | ✅          | ✅         |
 | Belarussian               | bel       | ✅  | ✅          |             |
 | Bengali                   | ben       | ✅  | ✅          | ✅          |
 | Bosnian                   | bos       | ✅  | ✅          | ✅          |
 | Bulgarian                 | bul       | ✅  | ✅          | ✅          |
-| Burmese                   | bur       | ✅  | ✅          | ✅          |
-| Catalan                   | cat       | ✅  | ✅          |             |
+| Burmese                   | bur       | ✅  | ✅          | ✅         |
+| Catalan                   | cat       | ✅  | ✅          | ✅        |
 | Classical Syriac          | syc       | ✅  |             |             |
-| Chinese (Cantonese)       | yue       | ✅  | ✅          |             |
+| Chinese (Cantonese)       | yue       | ✅  | ✅          | ✅          |
 | Chinese (Traditional)     | zho-t     | ✅  | ✅          | ✅          |
 | Chinese (Simplified)      | zho-s     | ✅  | ✅          | ✅          |
 | Chinese (Min)             | min       | ✅  |             |             |
@@ -47,7 +47,7 @@ The `vocab guide` column indicates whether a vocabulary guide is available for t
 | French (Quebec)           | fra-qu    | ✅  | ✅          | ✅          |
 | Gaelic                    | gla       | ✅  | ✅          |             |
 | Galician                  | glg       | ✅  | ✅          | ✅          |
-| Georgian                  | geo       | ✅  | ✅          | ✅          |
+| Georgian                  | geo       | ✅  | ✅          |           |
 | German                    | ger       | ✅  | ✅          | ✅          |
 | Greek                     | gre       | ✅  | ✅          | ✅          |
 | Greek (Ancient)           | grc       | ✅  |             |             |
@@ -58,29 +58,29 @@ The `vocab guide` column indicates whether a vocabulary guide is available for t
 | Icelandic                 | ice       | ✅  | ✅          | ✅          |
 | Ido                       | ido       | ✅  |             |             |
 | Indonesian                | ind       | ✅  | ✅          | ✅          |
-| Interlingua               | ina       | ✅  |             | ✅          |
-| Irish                     | gle       | ✅  | ✅          |             |
-| Italian                   | ita       | ✅  | ✅          |             |
+| Interlingua               | ina       | ✅  |             |           |
+| Irish                     | gle       | ✅  | ✅          | ✅           |
+| Italian                   | ita       | ✅  | ✅          | ✅           |
 | Jamaican Creole           | jam       | ✅  | ✅          |             |
 | Japanese                  | jpn       | ✅  | ✅          | ✅          |
-| Kazakh                    | kaz       | ✅  | ✅          | ✅          |
-| Khmer                     | khm       | ✅  | ✅          |             |
+| Kazakh                    | kaz       | ✅  | ✅          |           |
+| Khmer                     | khm       | ✅  | ✅          | ✅           |
 | Korean                    | kor       | ✅  | ✅          | ✅          |
 | Kurdish                   | kur       | ✅  | ✅          |             |
-| Latin (Classical)         | lat-clas  | ✅  | ✅          |             |
-| Latin (Ecclesiastical)    | lat-eccl  | ✅  | ✅          |             |
+| Latin (Classical)         | lat-clas  | ✅  | ✅          | ✅            |
+| Latin (Ecclesiastical)    | lat-eccl  | ✅  | ✅          | ✅            |
 | Lithuanian                | lit       | ✅  | ✅          | ✅          |
 | Luxembourgish             | ltz       | ✅  | ✅          |             |
-| Macedonian                | mac       | ✅  | ✅          | ✅          |
+| Macedonian                | mac       | ✅  | ✅          |           |
 | Maltese                   | mlt       | ✅  | ✅          |             |
 | Middle English            | enm       | ✅  |             |             |
-| Northeastern Thai         | tts       | ✅  |             |             |
+| Northeastern Thai         | tts       | ✅  |             | ✅           |
 | Northern Sami             | sme       | ✅  | ✅          |             |
 | Norwegian Bokmål          | nob       | ✅  | ✅          | ✅          |
 | Oriya                     | ori       | ✅  | ✅          |             |
 | Old English               | ang       | ✅  |             |             |
 | Papiamento                | pap       | ✅  | ✅          |             |
-| Persian                   | fas       | ✅  | ✅          | ✅          |
+| Persian                   | fas       | ✅  | ✅          |           |
 | Polish                    | pol       | ✅  | ✅          | ✅          |
 | Portuguese (Portugal)     | por-po    | ✅  | ✅          | ✅          |
 | Portuguese (Brazil)       | por-bz    | ✅  | ✅          | ✅          |
@@ -89,7 +89,7 @@ The `vocab guide` column indicates whether a vocabulary guide is available for t
 | Sanskrit                  | san       | ✅  | ✅          |             |
 | Serbian                   | srp       | ✅  | ✅          | ✅          |
 | Serbo-Croatian (Latin)    | hbs-latn  | ✅  | ✅          | ✅          |
-| Serbo-Croatian (Cyrillic) | hbs-cyrl  | ✅  | ✅          |             |
+| Serbo-Croatian (Cyrillic) | hbs-cyrl  | ✅  | ✅          | ✅           |
 | Sindhi                    | snd       | ✅  | ✅          |             |
 | Slovak                    | slo       | ✅  | ✅          | ✅          |
 | Slovenian                 | slv       | ✅  | ✅          | ✅          |
@@ -108,8 +108,8 @@ The `vocab guide` column indicates whether a vocabulary guide is available for t
 | Vietnamese (Northern)     | vie-n     | ✅  | ✅          | ✅          |
 | Vietnamese (Central)      | vie-c     | ✅  | ✅          | ✅          |
 | Vietnamese (Southern)     | vie-s     | ✅  | ✅          | ✅          |
-| Welsh (North)             | wel-nw    | ✅  | ✅          |             |
-| Welsh (South)             | wel-sw    | ✅  | ✅          |             |
+| Welsh (North)             | wel-nw    | ✅  | ✅          | ✅           |
+| Welsh (South)             | wel-sw    | ✅  | ✅          | ✅           |
 
 ## Native languages
 
