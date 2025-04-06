@@ -1,28 +1,28 @@
-![FluentAI](https://github.com/StephanAkkerman/FluentAI/blob/main/img/banner-withbg.jpg)
+![mnemorai](https://github.com/StephanAkkerman/mnemorai/blob/main/img/banner.jpg)
 
-1. [What is FluentAI?](#what-is-fluentai)
-2. [What is FluentAI for?](#what-is-fluentai-for)
-3. [How does FluentAI work?](#how-does-fluentai-work)
-4. [How is FluentAI designed?](#how-is-fluentai-designed)
+1. [What is mnemorai?](#what-is-fluentai)
+2. [What is mnemoraifor?](#what-is-mnemorai-for)
+3. [How does mnemorai work?](#how-does-mnemorai-work)
+4. [How is mnemoraidesigned?](#how-is-mnemorai-designed)
 
-## What is FluentAI?
+## What is mnemorai?
 
-FluentAI is inspired by the method detailed in the paper [SmartPhone: Exploring Keyword Mnemonic with Auto-generated Verbal and Visual Cues by Jaewook Lee and Andrew Lan](https://arxiv.org/pdf/2305.10436.pdf). The aim is to recreate their approach using accessible, open-source models.
+mnemoraiis inspired by the method detailed in the paper [SmartPhone: Exploring Keyword Mnemonic with Auto-generated Verbal and Visual Cues by Jaewook Lee and Andrew Lan](https://arxiv.org/pdf/2305.10436.pdf). The aim is to recreate their approach using accessible, open-source models.
 The pipeline they propose, as shown below, serves as the blueprint for our project. It illustrates the process of automating language learning, blending cutting-edge AI techniques with proven language learning methodology.
 
-![smartphone-pipe](https://github.com/StephanAkkerman/FluentAI/assets/45365128/c9ca3190-b136-453d-91cd-f785eac11fa3)
+![smartphone-pipe](https://github.com/StephanAkkerman/mnemorai/assets/45365128/c9ca3190-b136-453d-91cd-f785eac11fa3)
 
 The SmartPhone paper uses the ideas from the 2014 paper [TransPhoner: Automated Mnemonic Keyword Generation](https://graphics.stanford.edu/projects/transphoner/). This paper is the foundation of the methods they use in SmartPhone but does not use AI for the creation of mnemonics. In the image below you can see how it creates phonetically similar mnemonics for a given word, such as ratatouille.
 
 ![transphoner](https://github.com/user-attachments/assets/0fcf5555-547a-457a-8a43-17ed06bb43dc)
 
-## What is FluentAI for?
+## What is mnemorai for?
 
-FluentAI is meant for people who want a more efficient way of learning vocabulary when learning languages.
+mnemorai is meant for people who want a more efficient way of learning vocabulary when learning languages.
 
-## How does FluentAI work?
+## How does mnemorai work?
 
-In this section, we will describe the technical process of how FluentAI creates the mnemonics and the images.
+In this section, we will describe the technical process of how mnemorai creates the mnemonics and the images.
 
 ### Mnemonic Word Generation 🏭
 
@@ -54,15 +54,15 @@ To determine the best mnemonic word, we use the methods described above. The res
 
 Just like the previously mentioned papers, the best mnemonic word is passed to an LLM that creates the input for the text-to-image model. The output of this LLM is then passed to the text-to-image model that then generates the image.
 
-## How is FluentAI designed?
+## How is mnemorai designed?
 
 The image below displays the overview of the design.
 
-![figma](https://github.com/StephanAkkerman/FluentAI/blob/main/img/Architectural%20Overview.png)
+![figma](https://github.com/StephanAkkerman/mnemorai/blob/main/img/Architectural%20Overview.png)
 
 To see the latest updates of the architectural overview view our [Figma board](https://www.figma.com/board/zkIYtrCM3ri0ER62p4WiEt/Architectural-Overview?node-id=0-1&t=6vREjL5A8JitOAeG-1)
 
 ### Code overview
 The image below shows how the classes are connected with each other in the back-end and front-end.
 
-![fluentai drawio](https://github.com/user-attachments/assets/c1f99362-7631-4d8d-98c6-ac591301835b)
+![mnemorai drawio](https://github.com/user-attachments/assets/c1f99362-7631-4d8d-98c6-ac591301835b)
