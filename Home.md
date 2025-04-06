@@ -1,4 +1,4 @@
-![mnemorai](https://github.com/StephanAkkerman/mnemorai/blob/main/img/banner.jpg)
+![mnemorai](https://github.com/StephanAkkerman/mnemorai/blob/main/img/banner.png)
 
 1. [What is mnemorai?](#what-is-fluentai)
 2. [What is mnemoraifor?](#what-is-mnemorai-for)
